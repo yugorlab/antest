@@ -94,3 +94,15 @@ body:not(.ready) *{animation-play-state:paused!important}
 @keyframes pop{from{opacity:0;visibility:hidden;transform:scale(.3)}}
 @keyframes moonrise{from{opacity:0;visibility:hidden;transform:translateY(35%)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Домик и дерево стоят по изгибу планеты */
+.stage .house{left:27.7%;top:17.3%;rotate:-18deg;transform-origin:50% 98%}
+.stage .tree{left:49.8%;top:17.7%;rotate:28deg;transform-origin:50% 98%}
+
+/* Объём и светлячки */
+.stage .planet{filter:brightness(1) drop-shadow(0 0 18px #6488B088)}
+.bug{position:absolute;width:6px;height:6px;border-radius:50%;pointer-events:none;background:var(--star);box-shadow:0 0 10px 3px #FFB86699;
+animation:wander 6s ease-in-out infinite alternate,blink 3s 5s ease-in-out infinite backwards}
+@keyframes wander{33%{translate:22px -18px}66%{translate:-14px -26px}to{translate:18px 10px}}
+@keyframes blink{0%,100%{opacity:0}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.bug{animation:none!important}}

@@ -51,3 +51,14 @@ note.addEventListener('click', e => { if (e.target === note) note.close(); });
 
 // Вступление начинается, когда все картинки загрузились
 addEventListener('load', () => document.body.classList.add('ready'));
+
+// Светлячки: число можно менять
+for (let i = 0; i < 14; i++) {
+  const bug = document.createElement('span');
+  bug.className = 'bug';
+  bug.style.left = 16 + Math.random() * 68 + '%';
+  bug.style.top = 28 + Math.random() * 60 + '%';
+  bug.style.animationDuration = 5 + Math.random() * 5 + 's, ' + (2 + Math.random() * 3) + 's';
+  bug.style.animationDelay = -Math.random() * 6 + 's, ' + (5 + Math.random() * 3) + 's';
+  document.querySelector('.bob').append(bug);
+}
