@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.w{animation:g 3s ease-in-out infinite alternate}@keyframes g{from{opacity:.65}to{opacity:1}}.h{opacity:.18}@media(prefers-reduced-motion:reduce){.w{animation:none}}</style>
-<path fill="#6488B0" d="M66 22h10v24H66z"/><path fill="#B8C7E0" d="M22 50h56v48H22z"/>
-<path fill="#1B3154" stroke="#6488B0" stroke-width="3" stroke-linejoin="round" d="M12 54 50 18l38 36z"/>
-<g class="w"><g class="h" fill="#FFB866"><circle cx="35" cy="69" r="15"/><circle cx="66" cy="69" r="15"/></g>
-<g fill="#FFB866"><rect x="28" y="62" width="14" height="14" rx="3"/><rect x="59" y="62" width="14" height="14" rx="3"/><circle cx="50" cy="39" r="6"/></g></g>
-<path fill="#31547B" d="M43 98V86q7-9 14 0v12z"/></svg>

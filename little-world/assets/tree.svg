@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><style>.a,.b{transform-origin:50px 68px;animation:s 5s ease-in-out infinite alternate}.b{animation-duration:3.8s;animation-delay:-2s}@keyframes s{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}@media(prefers-reduced-motion:reduce){.a,.b{animation:none}}</style>
-<path fill="#B8C7E0" d="M45 98q5-24 1-48h8q-4 24 1 48z"/>
-<g class="a" fill="#31547B"><circle cx="34" cy="46" r="21"/><circle cx="66" cy="46" r="21"/></g>
-<g class="b"><circle cx="50" cy="31" r="25" fill="#6488B0"/><g fill="#FFE9A8"><circle cx="39" cy="27" r="3"/><circle cx="62" cy="37" r="3"/><circle cx="54" cy="17" r="2.5"/><circle cx="30" cy="49" r="2.5"/><circle cx="70" cy="51" r="2.5"/></g></g></svg>
