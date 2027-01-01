@@ -19,7 +19,6 @@ button:focus-visible{outline:2px dashed var(--star);outline-offset:3px}
 .stage .tree{left:52%;top:19%;width:29%}
 .stage .gift{left:43%;top:53%;width:14%}
 .gift img{transform-origin:50% 90%}
-.gift:hover img,.gift:focus-visible img,.gift:active img{animation:wiggle .7s ease-in-out infinite}
 .stage .cloud{position:absolute;pointer-events:none;width:34%;animation:float 38s ease-in-out infinite alternate}
 .c1{left:-4%;top:14%;opacity:.75}
 .c2{right:-4%;top:70%;animation-delay:-19s!important;animation-direction:alternate-reverse!important}
@@ -33,3 +32,46 @@ dialog button{font:inherit;font-size:1.15rem;padding:8px 26px;border:0;border-ra
 @keyframes float{from{transform:translateX(0)}to{transform:translateX(55%)}}
 @keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Реакции объектов */
+.house img,.tree img{transform-origin:50% 98%}
+.stage button img{transition:filter .3s}
+button:focus-visible img{filter:drop-shadow(0 0 10px var(--star))}
+@media (hover:hover){
+ .stage button:hover img{filter:drop-shadow(0 0 10px var(--star))}
+ .house:hover img{filter:brightness(1.15) drop-shadow(0 0 16px var(--warm))}
+ .tree:hover img{animation:rustle 1.2s ease-in-out infinite}
+ .gift:hover img{animation:wiggle .7s ease-in-out infinite}
+ .moon button:hover img{animation:rock 1.6s ease-in-out infinite}
+}
+.stage .house.react img{animation:hop .6s}
+.stage .tree.react img{animation:rustle .3s 2}
+.stage .gift.react img{animation:jump .6s}
+.stage .moon button.react img{animation:spin .6s}
+.spark{position:fixed;z-index:2;pointer-events:none;color:var(--star);font-size:18px;animation:fly .8s ease-out forwards}
+@keyframes rustle{25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+@keyframes rock{25%{transform:rotate(-12deg)}75%{transform:rotate(8deg)}}
+@keyframes hop{35%{transform:scale(1.08,.9)}65%{transform:translateY(-10px) scale(.95,1.08)}}
+@keyframes jump{40%{transform:translateY(-35%) rotate(-10deg) scale(1.15)}70%{transform:translateY(0) scale(1.1,.9)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fly{to{translate:var(--x) var(--y);opacity:0;scale:.3}}
+
+/* Плавное окно */
+dialog,dialog::backdrop{opacity:0;transition:opacity .35s,translate .35s,scale .35s,display .35s allow-discrete,overlay .35s allow-discrete}
+dialog{translate:0 24px;scale:.9;max-height:85dvh;overflow:auto}
+dialog[open]{opacity:1;translate:0 0;scale:1}
+dialog[open]::backdrop{opacity:1}
+@starting-style{dialog[open]{opacity:0;translate:0 24px;scale:.9}dialog[open]::backdrop{opacity:0}}
+
+/* Маленькие экраны */
+@media (max-width:600px) and (orientation:portrait){
+ .stage{width:min(94vw,66dvh);scale:1.14;margin:7% 0}
+ .hint{font-size:1.05rem}
+}
+@media (max-height:500px) and (orientation:landscape){
+ body{padding:6px;gap:0}
+ h1{position:absolute;top:10px;left:16px;font-size:1.6rem}
+ .hint{display:none}
+ .stage{width:min(94vw,94dvh)}
+}
+@media (prefers-reduced-motion:reduce){*,*::backdrop{animation:none!important;transition:none!important}}
