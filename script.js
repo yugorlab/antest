@@ -48,3 +48,6 @@ document.querySelectorAll('[data-key]').forEach(btn => btn.addEventListener('cli
   }, calm ? 0 : 650);
 }));
 note.addEventListener('click', e => { if (e.target === note) note.close(); });
+
+// Вступление начинается, когда все картинки загрузились
+addEventListener('load', () => document.body.classList.add('ready'));

@@ -75,3 +75,22 @@ dialog[open]::backdrop{opacity:1}
  .stage{width:min(94vw,94dvh)}
 }
 @media (prefers-reduced-motion:reduce){*,*::backdrop{animation:none!important;transition:none!important}}
+
+/* Вступление: задержки задают порядок появления */
+.stars{animation:fade 1.6s ease both}
+h1{animation:rise 1.2s .5s ease backwards}
+.stage .planet{animation:grow 1.6s 1.2s ease-out backwards}
+.stage .house{animation:rise .9s 2.6s ease-out backwards}
+.stage .tree{animation:rise .9s 2.9s ease-out backwards}
+.stage .gift{animation:pop .7s 3.7s cubic-bezier(.3,1.6,.5,1) backwards}
+.moon{animation:moonrise 1.8s 4.3s ease-out backwards}
+.hint{animation:rise 1s 5.8s ease backwards}
+.stage .cloud{transition:opacity 2s 1.4s}
+body:not(.ready) .cloud{opacity:0}
+body:not(.ready) *{animation-play-state:paused!important}
+@keyframes fade{from{opacity:0}}
+@keyframes rise{from{opacity:0;visibility:hidden;transform:translateY(16px)}}
+@keyframes grow{from{opacity:0;transform:scale(.88);filter:brightness(.2)}}
+@keyframes pop{from{opacity:0;visibility:hidden;transform:scale(.3)}}
+@keyframes moonrise{from{opacity:0;visibility:hidden;transform:translateY(35%)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
