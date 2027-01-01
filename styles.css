@@ -109,7 +109,7 @@ animation:wander 6s ease-in-out infinite alternate,blink 3s 5s ease-in-out infin
 
 /* Заборчики и трава на краю планеты. Место задаёт --a в index.html */
 .rim{position:absolute;inset:0;pointer-events:none;rotate:var(--a);transform-origin:50% 71%;animation:fade 1s 3.2s backwards}
-.stage .rim .fence{position:absolute;left:41%;top:36.6%;width:18%}
+.stage .rim .fence{position:absolute;left:0;top:0;width:100%}
 .stage .rim .grass{position:absolute;left:46.5%;top:37.6%;width:7%}
 .grass img{transform-origin:50% 100%}
 .stage .grass:hover img{filter:none}
