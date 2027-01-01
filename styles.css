@@ -114,6 +114,3 @@ animation:wander 6s ease-in-out infinite alternate,blink 3s 5s ease-in-out infin
 .grass img{transform-origin:50% 100%}
 .stage .grass:hover img{filter:none}
 .stage .grass.react img{animation:rustle .35s 3}
-
-/* Трава перед домиком и заборами */
-.stage .front{position:absolute;left:0;top:0;width:100%;pointer-events:none;animation:fade 1s 3.4s backwards}
