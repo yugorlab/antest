@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 60"><style>path{transform-origin:50px 60px;animation:s 3.2s ease-in-out infinite alternate}.b{animation-duration:2.4s;animation-delay:-1s}@keyframes s{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}@media(prefers-reduced-motion:reduce){path{animation:none}}</style>
+<path fill="#6488B0" d="M18 60Q16 36 4 22Q26 30 30 48Q30 22 22 8Q44 24 44 50Q50 20 64 2Q60 30 58 48Q68 24 88 16Q74 36 74 60Z"/>
+<path class="b" fill="#B8C7E0" d="M30 60Q30 44 18 34Q36 38 42 52Q40 30 50 16Q56 34 54 52Q62 36 80 32Q66 46 66 60Z"/></svg>

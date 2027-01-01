@@ -62,3 +62,9 @@ for (let i = 0; i < 14; i++) {
   bug.style.animationDelay = -Math.random() * 6 + 's, ' + (5 + Math.random() * 3) + 's';
   document.querySelector('.bob').append(bug);
 }
+
+// Трава колышется от нажатия, без посланий
+document.querySelectorAll('.grass').forEach(g => {
+  g.addEventListener('click', () => g.classList.add('react'));
+  g.addEventListener('animationend', e => { if (e.animationName === 'rustle') g.classList.remove('react'); });
+});
