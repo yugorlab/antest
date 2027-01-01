@@ -1,0 +1,35 @@
+:root{--night:#080F20;--deep:#101D38;--blue:#1B3154;--sky:#31547B;--haze:#6488B0;
+--moon:#F4F0DC;--star:#FFE9A8;--mist:#B8C7E0;--warm:#FFB866;--px:0;--py:0}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100dvh;overflow-x:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;
+font-family:Neucha,"Comic Sans MS",cursive;color:var(--moon);text-align:center;
+background:radial-gradient(ellipse at 50% 75%,var(--blue),var(--deep) 45%,var(--night) 80%) var(--night)}
+.stars{position:fixed;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);object-fit:cover;pointer-events:none;translate:calc(var(--px)*-6px) calc(var(--py)*-6px)}
+h1{position:relative;font-weight:400;font-size:clamp(2rem,8vw,3rem);text-shadow:0 0 18px var(--sky)}
+.hint{position:relative;color:var(--mist);font-size:1.15rem}
+.stage{position:relative;width:min(94vw,72vh,640px);aspect-ratio:1}
+.layer{position:absolute;inset:0;pointer-events:none;translate:calc(var(--px)*var(--d)*-1px) calc(var(--py)*var(--d)*-1px);transition:translate .4s ease-out}
+.stage button{position:absolute;pointer-events:auto;background:none;border:0;padding:0;cursor:pointer;border-radius:20px}
+.stage img{display:block;width:100%}
+button:focus-visible{outline:2px dashed var(--star);outline-offset:3px}
+.moon button{left:72%;top:1%;width:20%;animation:drift 14s ease-in-out infinite alternate}
+.bob{position:absolute;inset:0;animation:bob 7s ease-in-out infinite alternate}
+.stage .planet{position:absolute;left:19%;top:40%;width:62%}
+.stage .house{left:28%;top:18%;width:27%}
+.stage .tree{left:52%;top:19%;width:29%}
+.stage .gift{left:43%;top:53%;width:14%}
+.gift img{transform-origin:50% 90%}
+.gift:hover img,.gift:focus-visible img,.gift:active img{animation:wiggle .7s ease-in-out infinite}
+.stage .cloud{position:absolute;pointer-events:none;width:34%;animation:float 38s ease-in-out infinite alternate}
+.c1{left:-4%;top:14%;opacity:.75}
+.c2{right:-4%;top:70%;animation-delay:-19s!important;animation-direction:alternate-reverse!important}
+dialog{margin:auto;width:min(88vw,380px);padding:28px 24px;border:2px solid var(--haze);border-radius:28px;background:var(--deep);color:var(--moon);text-align:center;box-shadow:0 0 50px var(--sky)}
+dialog::backdrop{background:#080F20cc}
+dialog h2{font-weight:400;font-size:1.9rem;color:var(--star)}
+dialog p{margin:12px 0 20px;font-size:1.3rem;line-height:1.5;white-space:pre-line}
+dialog button{font:inherit;font-size:1.15rem;padding:8px 26px;border:0;border-radius:99px;background:var(--warm);color:var(--night);cursor:pointer}
+@keyframes bob{from{transform:translateY(-6px) rotate(-1.2deg)}to{transform:translateY(8px) rotate(1.2deg)}}
+@keyframes drift{from{transform:translate(0,0)}to{transform:translate(-18px,14px) rotate(-6deg)}}
+@keyframes float{from{transform:translateX(0)}to{transform:translateX(55%)}}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

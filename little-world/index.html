@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Маленький мир</title>
+<link href="https://fonts.googleapis.com/css2?family=Neucha&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<img class="stars" src="assets/stars.svg" alt="">
+<h1>Маленький мир</h1>
+<main class="stage">
+  <div class="layer moon" style="--d:10"><button data-key="moon" aria-label="Луна"><img src="assets/moon.svg" alt=""></button></div>
+  <img class="cloud c1" src="assets/clouds.svg" alt="">
+  <div class="layer world" style="--d:18">
+    <div class="bob">
+      <img class="planet" src="assets/planet.svg" alt="">
+      <button class="house" data-key="house" aria-label="Домик"><img src="assets/house.svg" alt=""></button>
+      <button class="tree" data-key="tree" aria-label="Дерево"><img src="assets/tree.svg" alt=""></button>
+      <button class="gift" data-key="gift" aria-label="Подарок"><img src="assets/gift.svg" alt=""></button>
+    </div>
+  </div>
+  <img class="cloud c2" src="assets/clouds.svg" alt="">
+</main>
+<p class="hint">Коснись чудес на этой планете</p>
+<dialog id="note">
+  <h2></h2><p></p>
+  <form method="dialog"><button>Закрыть</button></form>
+</dialog>
+<script src="messages/messages.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
